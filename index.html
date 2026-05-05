@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Naimah Bukoye | Frontend Developer</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emeraldLux: "#064E3B",
+            burntOrange: "#CC5500",
+            softGold: "#F5E6CA"
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .lux-bg {
+      background-color: rgb(5, 31, 5);
+    }
+
+    .glass {
+      backdrop-filter: blur(10px);
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .glow {
+      box-shadow: 0 0 25px rgba(204, 85, 0, 0.5);
+    }
+  </style>
+</head>
+
+<body class="lux-bg text-white scroll-smooth">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 w-full z-50 glass px-8 py-4 flex justify-between items-center">
+    <h1 class="font-bold text-lg tracking-wide italic">NB</h1>
+    <div class="space-x-6 text-sm">
+      <a href="#" class="hover:text-burntOrange">Home</a>
+      <a href="#projects" class="hover:text-burntOrange">Projects</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+
+    <!-- Profile Image -->
+    <div class="mb-6">
+      <img src="img/image.png"
+           class="w-32 h-32 rounded-full border-4 border-burntOrange glow object-cover"/>
+    </div>
+
+    <!-- Name -->
+    <h1 class="text-5xl md:text-6xl font-bold mb-4">
+      Naimah <span class="text-burntOrange">Bukoye</span>
+    </h1>
+
+    <!-- Subtitle -->
+    <h2 class="text-xl md:text-2xl text-softGold italic mb-4">
+      Crafting Elegant & Impactful Digital Experiences
+    </h2>
+
+    <!-- Role -->
+    <p class="mb-6 text-gray-200">Frontend Developer</p>
+
+    <!-- Description -->
+    <p class="max-w-2xl text-gray-300 mb-10">
+      I build refined, user-focused interfaces that merge aesthetics with performance. 
+      My goal is to create seamless digital experiences that feel as good as they look.
+    </p>
+
+    <!-- CTA -->
+    <a href="#projects"
+       class="px-8 py-3 bg-burntOrange rounded-full font-semibold hover:scale-105 transition glow">
+       View My Projects
+    </a>
+
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="py-20 px-6 bg-black/20">
+
+    <h2 class="text-3xl font-bold text-center mb-12">
+      Selected <span class="text-burntOrange">Projects</span>
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+      <!-- Project Card -->
+      <div class="glass p-6 rounded-2xl hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-2">Portfolio Website</h3>
+        <p class="text-gray-300 text-sm mb-4">
+          A modern responsive portfolio built with Tailwind CSS and JavaScript.
+        </p>
+        <button class="text-burntOrange text-sm">View Details →</button>
+      </div>
+
+      <!-- Project Card -->
+      <div class="glass p-6 rounded-2xl hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-2">Landing Page UI</h3>
+        <p class="text-gray-300 text-sm mb-4">
+          High-converting landing page with clean UI and smooth animations.
+        </p>
+        <button class="text-burntOrange text-sm">View Details →</button>
+      </div>
+
+      <!-- Project Card -->
+      <div class="glass p-6 rounded-2xl hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-2">JavaScript App</h3>
+        <p class="text-gray-300 text-sm mb-4">
+          Interactive web app with dynamic DOM manipulation and logic.
+        </p>
+        <button class="text-burntOrange text-sm">View Details →</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- JS -->
+  <script src="./script.js"></script>
+</body>
+</html>
